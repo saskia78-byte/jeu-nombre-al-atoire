@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Jeu de nombre aléatoire</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <div class="container"></div>
+        </div>
+        <div class="header-bottom">
+            <div class="container">
+                <h1>Jeu du nombre aléatoire</h1>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="main-grid">
+                <h3>Choississez un niveau:</h3>
+                <div id="choixNiveau">
+                    <button onclick="initJeu(`facile`)">Facile</button>
+                    <button onclick="initJeu(`moyen`)">Moyen</button>
+                    <button onclick="initJeu(`difficile`)">Difficile</button>
+                </div>
+                <p id="message"></p>
+                <p id="messageAccueil"></p>
+                <p id="messageReponse"></p>
+                <p id="vies"></p>
+                <div id="zoneReponse">
+                    <input type="number" id="reponse" placeholder="Entrer un nombre">
+                    <button id="btnValider" onclick="jouer()">Valider</button>
+                    <br><br>
+                </div>
+                <div id="historiqueRep"></div>
+                <button id="btnRestart" onclick="restart()" style="display:none;">
+                    Rejouer
+                </button>
+                <script src="jeu.js"></script>
+            </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+}
+
+body {
+    background: #f1f4ff;
+    color: #333;
+}
+
+/* ---------------------- */
+/* HEADER                 */
+/* ---------------------- */
+
+header {
+    background: #51093c89;
+    padding: 20px 0;
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+/* ---------------------- */
+/* CONTAINER PRINCIPALE   */
+/* ---------------------- */
+
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Grid principale */
+.main-grid {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* ---------------------- */
+/* TITRES ET TEXTES       */
+/* ---------------------- */
+
+h3 {
+    margin: 10px 0 15px;
+    font-size: 22px;
+}
+
+#messageAccueil, #messageReponse, #vies {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+/* Message erreur ou info */
+#messageReponse {
+    font-weight: bold;
+    color: #d14;
+}
+
+/* ---------------------- */
+/* BOUTONS                */
+/* ---------------------- */
+
+button {
+    background: #51093c89;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #51093c89;
+}
+
+button:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+#btnRestart {
+    background: #51093c89;
+}
+
+#btnRestart:hover {
+    background: #51093c89;
+}
+
+/* ---------------------- */
+/* INPUT NOMBRE           */
+/* ---------------------- */
+
+#zoneReponse {
+    margin-top: 15px;
+}
+
+#reponse {
+    padding: 10px;
+    width: 140px;
+    font-size: 18px;
+    margin-right: 10px;
+    border-radius: 5px;
+    border: 1px solid #999;
+}
+
+/* ---------------------- */
+/* RESPONSIVE             */
+/* ---------------------- */
+
+@media (max-width: 500px) {
+    button {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    #reponse {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+
